@@ -18,6 +18,9 @@ import { REGISTRIES } from "@/lib/registries";
 /** Keys under home.steps, in order. */
 const STEPS = ["one", "two", "three"];
 
+/** Keys under home.trust.items, in order. */
+const TRUST = ["one", "two", "three", "four"];
+
 /** Keys under home.situations. */
 const SITUATIONS = ["noWill", "unknownAssets", "abroad", "firstTime", "business"];
 
@@ -50,7 +53,11 @@ export default async function Home() {
             <p className="mt-6 text-lg text-ink-soft">{t("lead")}</p>
           </FadeIn>
 
-          <FadeIn delay={450} className="mt-10 flex flex-col items-center gap-4">
+          <FadeIn delay={400}>
+            <p className="mx-auto mt-4 max-w-xl text-base text-ink-muted">{t("whoLine")}</p>
+          </FadeIn>
+
+          <FadeIn delay={500} className="mt-10 flex flex-col items-center gap-4">
             <Button href="/login" size="lg" className="w-full sm:w-auto">
               {t("startClaim")}
             </Button>
@@ -59,8 +66,37 @@ export default async function Home() {
             </Button>
           </FadeIn>
 
-          <FadeIn delay={600}>
+          <FadeIn delay={650}>
             <p className="mt-6 text-sm text-ink-muted">{t("reassurance")}</p>
+          </FadeIn>
+        </Container>
+      </section>
+
+      {/* ---------- Why families choose Aasra: value proposition + proof ---------- */}
+      <section className="pb-12">
+        <Container width="narrow">
+          <FadeIn>
+            <Card className="bg-sage-50 text-center">
+              <p className="text-sm font-medium uppercase tracking-wide text-sage-800">
+                {t("valueProp.eyebrow")}
+              </p>
+              <p className="mx-auto mt-4 max-w-2xl font-serif text-2xl leading-snug text-ink">
+                {t("valueProp.statement")}
+              </p>
+
+              <dl className="mt-10 grid grid-cols-2 gap-6 sm:grid-cols-4">
+                {TRUST.map((item) => (
+                  <div key={item}>
+                    <dt className="font-serif text-3xl text-sage-800">
+                      {t(`trust.items.${item}.stat`)}
+                    </dt>
+                    <dd className="mt-1 text-sm text-ink-soft">
+                      {t(`trust.items.${item}.label`)}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </Card>
           </FadeIn>
         </Container>
       </section>
