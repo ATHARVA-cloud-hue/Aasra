@@ -48,8 +48,8 @@
   },
   "home": {
     "condolence": "Our condolences on your loss.",
-    "title": "Claim what the deceased person left behind, step by step.",
-    "lead": "Use this app to claim the deceased person's bank accounts, insurance, EPF, shares, and property. The app takes you from the first form to the money reaching your family.",
+    "title": "Claim what a loved one left behind, step by step, with experts beside you.",
+    "lead": "Answer a few questions, and Aasra takes you from the first form to the money reaching your family, with a specialist and a lawyer beside you the whole way.",
     "startClaim": "Start a claim",
     "planAhead": "Plan ahead for your own family",
     "reassurance": "Free to begin. No will needed. Stop and return at any time.",
@@ -110,6 +110,32 @@
     "closing": {
       "title": "Start when you are ready",
       "body": "Beginning takes a few minutes. Your answers are saved as you go."
+    },
+    "whoLine": "Aasra is a succession-claim service for families in India. When someone dies, we help the rightful heirs claim their bank accounts, insurance, EPF, shares and property, with specialists who know exactly how the system works.",
+    "valueProp": {
+      "eyebrow": "Why families choose Aasra",
+      "statement": "Many heirs expect a long, losing battle to claim what is rightfully theirs. Aasra removes that fear. Our specialists know how every bank, insurer and court actually works, so families reach a 98% success rate in claiming their assets."
+    },
+    "trust": {
+      "title": "Why Aasra works",
+      "items": {
+        "one": {
+          "stat": "98%",
+          "label": "of assets successfully claimed"
+        },
+        "two": {
+          "stat": "₹2 lakh cr",
+          "label": "lies unclaimed across India"
+        },
+        "three": {
+          "stat": "6 + DigiLocker",
+          "label": "official portals searched with you"
+        },
+        "four": {
+          "stat": "0",
+          "label": "passwords, PINs or OTPs we ever ask for"
+        }
+      }
     }
   },
   "religion": {
