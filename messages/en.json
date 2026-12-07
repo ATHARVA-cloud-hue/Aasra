@@ -128,8 +128,8 @@
           "label": "lies unclaimed across India"
         },
         "three": {
-          "stat": "6 + DigiLocker",
-          "label": "official portals searched with you"
+          "stat": "6+",
+          "label": "official portals, plus DigiLocker, searched with you"
         },
         "four": {
           "stat": "0",

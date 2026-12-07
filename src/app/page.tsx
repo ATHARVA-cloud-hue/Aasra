@@ -84,13 +84,13 @@ export default async function Home() {
                 {t("valueProp.statement")}
               </p>
 
-              <dl className="mt-10 grid grid-cols-2 gap-6 sm:grid-cols-4">
+              <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-4">
                 {TRUST.map((item) => (
-                  <div key={item}>
-                    <dt className="font-serif text-3xl text-sage-800">
+                  <div key={item} className="flex min-w-0 flex-col items-center">
+                    <dt className="font-serif text-2xl leading-tight text-sage-800 [overflow-wrap:anywhere] sm:text-[1.75rem]">
                       {t(`trust.items.${item}.stat`)}
                     </dt>
-                    <dd className="mt-1 text-sm text-ink-soft">
+                    <dd className="mt-2 max-w-[18ch] text-sm leading-snug text-ink-soft">
                       {t(`trust.items.${item}.label`)}
                     </dd>
                   </div>
