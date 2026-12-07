@@ -45,6 +45,9 @@ export async function SiteHeader() {
             <HeaderLink href="/hidden-assets" label={t("nav.findLostMoneyFull")}>
               {t("nav.findLostMoney")}
             </HeaderLink>
+            <HeaderLink href="/vault" label={t("nav.vaultFull")}>
+              {t("nav.vault")}
+            </HeaderLink>
           </span>
           <HeaderLink href="/lawyers">{t("nav.talkToLawyer")}</HeaderLink>
           <LanguageSwitcher />

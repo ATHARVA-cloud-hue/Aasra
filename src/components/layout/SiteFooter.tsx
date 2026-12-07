@@ -33,6 +33,9 @@ export async function SiteFooter() {
             <li>
               <FooterLink href="/hidden-assets">{t("nav.findLostMoney")}</FooterLink>
             </li>
+            <li>
+              <FooterLink href="/vault">{t("nav.vaultFull")}</FooterLink>
+            </li>
           </ul>
         </nav>
 

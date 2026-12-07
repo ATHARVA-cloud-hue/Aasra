@@ -32,6 +32,8 @@ export default async function Home() {
   const t = await getTranslations("home");
   // The recovery card belongs to its own namespace, not to "home".
   const tRecovery = await getTranslations("recovery");
+  // The vault card likewise reads from its own "vault" namespace.
+  const tVault = await getTranslations("vault");
 
   return (
     <>
@@ -128,6 +130,22 @@ export default async function Home() {
               </Button>
 
               <p className="mt-4 text-sm text-ink-muted">{t("portals.safety")}</p>
+            </Card>
+          </FadeIn>
+        </Container>
+      </section>
+
+      {/* ---------- The encrypted document vault ---------- */}
+      <section className="py-10">
+        <Container width="narrow">
+          <FadeIn>
+            <Card>
+              <h2 className="text-xl">{tVault("home.title")}</h2>
+              <p className="mt-2 text-ink-soft">{tVault("home.body")}</p>
+              <Button href="/vault" className="mt-6 w-full sm:w-auto">
+                {tVault("home.button")}
+              </Button>
+              <p className="mt-4 text-sm text-ink-muted">{tVault("footnote")}</p>
             </Card>
           </FadeIn>
         </Container>
