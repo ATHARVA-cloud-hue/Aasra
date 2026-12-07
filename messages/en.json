@@ -23,7 +23,9 @@
     "loggingOut": "Logging out",
     "homeLabel": "{name} home",
     "recovery": "What can be recovered",
-    "recoveryFull": "See what the family may be able to recover"
+    "recoveryFull": "See what the family may be able to recover",
+    "vault": "Vault",
+    "vaultFull": "Your document vault"
   },
   "footer": {
     "label": "Footer",
@@ -920,5 +922,59 @@
     "paid": "Paid",
     "unpaid": "Unpaid",
     "note": "A lawyer contacts you directly once the fee is paid. Nothing legal is filed before a lawyer has read the case."
+  },
+  "vault": {
+    "eyebrow": "YOUR DOCUMENTS, ENCRYPTED",
+    "title": "Document vault",
+    "intro": "Keep the papers a claim needs in one place, locked with a passphrase only you know. Everything is encrypted on your device before it is saved.",
+    "footnote": "Aasra never sees your passphrase or your files unlocked. We never ask for a bank password, PIN or OTP.",
+    "loading": "Opening your vault...",
+    "show": "Show",
+    "hide": "Hide",
+    "forgotWarning": "Choose a passphrase you will remember. Because only you hold it, it cannot be reset, and a forgotten passphrase means the documents cannot be opened again.",
+    "deviceNote": "You are not signed in, so this vault is kept on this device. Create an account to reach it from anywhere.",
+    "security": "Your files are sealed with AES-GCM encryption, using a key made from your passphrase. Only the locked version is ever stored.",
+    "create": {
+      "title": "Create your vault",
+      "body": "Set a passphrase for your vault. This is the one key that will open your documents, so keep it safe.",
+      "passphraseLabel": "Vault passphrase",
+      "passphraseHint": "At least {min} characters.",
+      "confirmLabel": "Type it again",
+      "button": "Create vault",
+      "working": "Creating...",
+      "tooShort": "Please use at least {min} characters.",
+      "mismatch": "The two passphrases do not match."
+    },
+    "unlock": {
+      "title": "Unlock your vault",
+      "body": "Enter the passphrase you set to open your documents.",
+      "passphraseLabel": "Vault passphrase",
+      "button": "Unlock",
+      "working": "Unlocking...",
+      "wrong": "That passphrase did not open the vault. Passphrases are case-sensitive."
+    },
+    "open": {
+      "title": "Your documents",
+      "subtitle": "Unlocked. Lock the vault when you are done.",
+      "lock": "Lock",
+      "addHint": "Add a death certificate, a passbook, a policy, or any paper a claim needs.",
+      "addButton": "Add a document",
+      "adding": "Encrypting...",
+      "empty": "No documents yet. Add your first one above.",
+      "download": "Download",
+      "delete": "Remove",
+      "confirmDelete": "Remove \"{name}\" from your vault? This cannot be undone.",
+      "tooBig": "That file is larger than {mb} MB. Please add a smaller file.",
+      "untitled": "Untitled document"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "storage": "This browser would not let us open the vault. Try a normal (not private) window."
+    },
+    "home": {
+      "title": "Keep your documents safe",
+      "body": "Store the papers a claim needs in an encrypted vault that only your passphrase can open.",
+      "button": "Open the vault"
+    }
   }
 }
