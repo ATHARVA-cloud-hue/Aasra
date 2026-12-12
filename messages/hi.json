@@ -4,7 +4,11 @@
     "tagline": "मृतक की संपत्ति का दावा करने वाले परिवारों के लिए चरण-दर-चरण सहायता।",
     "description": "भारत में मृतक के बैंक खातों, बीमा, EPF, शेयर और अचल संपत्ति का दावा करने वाले परिवारों के लिए चरण-दर-चरण मार्गदर्शिका।",
     "legalLine": "Aasra एक तकनीकी और सेवा मंच है, विधि फर्म नहीं। यहाँ दी गई जानकारी कानूनी सलाह नहीं है। कोई भी कानूनी दस्तावेज़ दाखिल करने से पहले वकील उसकी समीक्षा करता है।",
-    "notALawFirmShort": "एक तकनीकी और सेवा मंच, विधि फर्म नहीं।"
+    "notALawFirmShort": "एक तकनीकी और सेवा मंच, विधि फर्म नहीं।",
+    "standingDisclaimer": "Aasra is a technology and service platform, not a law firm, and does not give legal advice. Legal work is handled by independent advocates whom you engage and pay directly. We never hold your money: institutions pay you directly. There is no guarantee that any amount will be recovered.",
+    "feeSharingLine": "Aasra charges a fixed service fee for coordination only. We never share fees with advocates and never take a percentage of what you recover.",
+    "phone": "+91 00000 00000",
+    "hours": "Every day, 9 am to 9 pm IST"
   },
   "language": {
     "label": "भाषा",
@@ -23,7 +27,13 @@
     "loggingOut": "लॉग आउट हो रहा है",
     "homeLabel": "{name} होम",
     "recovery": "क्या वापस मिल सकता है",
-    "recoveryFull": "देखें परिवार को क्या वापस मिल सकता है"
+    "recoveryFull": "देखें परिवार को क्या वापस मिल सकता है",
+    "forFamilies": "परिवारों के लिए",
+    "forInstitutions": "संस्थानों के लिए",
+    "security": "सुरक्षा",
+    "pricing": "मूल्य",
+    "freeEstimate": "अपना मुफ़्त अनुमान पाएं",
+    "callUs": "हमें कॉल करें"
   },
   "footer": {
     "label": "फ़ुटर",
@@ -110,6 +120,23 @@
     "closing": {
       "title": "जब आप तैयार हों, तब शुरू करें",
       "body": "शुरू करने में कुछ मिनट लगते हैं। आपके उत्तर साथ-साथ सहेजे जाते हैं।"
+    },
+    "freeEstimateCta": "अपना मुफ़्त अनुमान पाएं",
+    "doors": {
+      "title": "आप कहाँ से शुरू करना चाहेंगे?",
+      "familiesTitle": "परिवारों के लिए",
+      "familiesBody": "You have lost someone. We help you claim everything they left behind, from the first form to the money reaching your family.",
+      "familiesCta": "अपना मुफ़्त अनुमान पाएं",
+      "institutionsTitle": "संस्थानों के लिए",
+      "institutionsBody": "Employers, banks and insurers: a faster, verified way to settle death and transmission claims for the families you serve.",
+      "institutionsCta": "यह कैसे काम करता है"
+    },
+    "trust": {
+      "title": "सुरक्षित, निजी, और आपके साथ",
+      "verified": "वारिसों की पुष्टि",
+      "secure": "बैंक-स्तरीय एन्क्रिप्शन",
+      "independent": "वकील स्वतंत्र हैं",
+      "noCut": "हम आपकी वसूली में से कोई हिस्सा नहीं लेते"
     }
   },
   "religion": {
@@ -920,5 +947,297 @@
     "paid": "भरा हुआ",
     "unpaid": "बाकी",
     "note": "शुल्क भरने के बाद वकील स्वयं आपसे संपर्क करता है। वकील द्वारा मामला पढ़े जाने से पहले कोई कानूनी दस्तावेज़ दाखिल नहीं किया जाता।"
+  },
+  "consent": {
+    "title": "आपकी निजता",
+    "body": "यह साइट चलाने के लिए हम केवल ज़रूरी कुकीज़ का उपयोग करते हैं। आपकी सहमति से हम इसे बेहतर बनाने के लिए एनालिटिक्स भी उपयोग करते हैं। आपकी स्वीकृति तक गैर-ज़रूरी कुकीज़ बंद रहती हैं।",
+    "acceptAll": "सभी स्वीकारें",
+    "declineNonEssential": "गैर-ज़रूरी अस्वीकारें",
+    "learnMore": "हमारी निजता नीति पढ़ें"
+  },
+  "legal": {
+    "indexTitle": "Legal",
+    "indexLead": "Our terms, how we handle your data, and who to contact.",
+    "links": {
+      "terms": "Terms of service",
+      "privacy": "Privacy policy",
+      "disclaimer": "Disclaimer",
+      "grievance": "Grievance & Data Protection Officer"
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "updated": "Last updated: December 2026",
+      "lead": "Please read this carefully. It explains what Aasra is, and what it is not.",
+      "sections": [
+        {
+          "h": "We are not a law firm",
+          "body": [
+            "Aasra is a technology and service platform. We are not a law firm and we do not practise law. Nothing on this site is legal advice, and using Aasra does not create a lawyer-client relationship with us."
+          ]
+        },
+        {
+          "h": "Independent advocates",
+          "body": [
+            "Any legal work, such as a succession certificate, a letter of administration or a court petition, is carried out by independent advocates. You choose and engage the advocate, and you pay the advocate directly for their legal work. Advocates on our panel are independent professionals, not our employees."
+          ]
+        },
+        {
+          "h": "We never hold your money",
+          "body": [
+            "Money recovered from a bank, insurer, provident fund or other institution is paid by that institution directly to the rightful claimant. Aasra never receives, holds or routes the money you recover, and never takes a percentage of it."
+          ]
+        },
+        {
+          "h": "No guarantee of recovery",
+          "body": [
+            "Every estate is different. We cannot and do not guarantee that any particular amount will be recovered, or that any claim will succeed. Timelines and outcomes depend on the institutions, the documents and the law."
+          ]
+        },
+        {
+          "h": "Information, not solicitation",
+          "body": [
+            "The content on this site is provided for general information. It is not an advertisement for, or solicitation of, legal services."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of service",
+      "updated": "Last updated: December 2026",
+      "lead": "These terms govern your use of Aasra.",
+      "sections": [
+        {
+          "h": "Who we are",
+          "body": [
+            "Aasra is a technology and service platform that helps families coordinate the claiming of a deceased person's assets. We are not a law firm."
+          ]
+        },
+        {
+          "h": "What the service is",
+          "body": [
+            "We provide tools and coordination: a free recovery estimate, document reading, checklists, searches of official portals, and, where you choose, a case manager who helps you through the process. We do not give legal advice."
+          ]
+        },
+        {
+          "h": "Fees",
+          "body": [
+            "You pay Aasra a fixed service fee for the tier you choose. Our fee is never a percentage of what you recover. Government, court and statutory charges, and applicable GST, are pass-through costs that are separate from our fee and are stated before you pay.",
+            "We never share fees with advocates. Any advocate you engage is paid by you directly for their legal work."
+          ]
+        },
+        {
+          "h": "Refunds",
+          "body": [
+            "Our refund policy for each tier is shown at the point of purchase. If we cannot begin the work you paid for, we refund the service fee for that work."
+          ]
+        },
+        {
+          "h": "Your responsibilities",
+          "body": [
+            "You confirm that you are entitled to act in the matter and that the information and documents you provide are accurate. Providing false information to claim another person's assets is a serious offence."
+          ]
+        },
+        {
+          "h": "Limitation of liability",
+          "body": [
+            "Aasra is not liable for the decisions of banks, insurers, courts or other institutions, for the acts of independent advocates, or for any outcome of a claim. Our total liability is limited to the service fee you paid us."
+          ]
+        },
+        {
+          "h": "Governing law",
+          "body": [
+            "These terms are governed by the laws of India, and disputes are subject to the courts of Mumbai, Maharashtra."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "updated": "Last updated: December 2026",
+      "lead": "This policy explains what personal data we collect, why, and the rights you have over it. It is written to meet the Digital Personal Data Protection Act, 2023.",
+      "sections": [
+        {
+          "h": "What we collect",
+          "body": [
+            "We collect only what a claim needs: your contact details, details of the deceased person, the heirs, and the documents you choose to upload (such as a death certificate or identity proof)."
+          ]
+        },
+        {
+          "h": "Consent",
+          "body": [
+            "We collect your data with your consent, taken at the point you enter it, for the specific purpose of helping you make a claim. You can withdraw consent at any time by contacting our Grievance and Data Protection Officer."
+          ]
+        },
+        {
+          "h": "How we protect it",
+          "body": [
+            "Documents you place in your vault are encrypted on your own device before they reach us, so we cannot read them without your passphrase. Access to case data is restricted and logged."
+          ]
+        },
+        {
+          "h": "Who we share it with",
+          "body": [
+            "We share your data only with the institutions you ask us to claim from, and with an advocate you choose to engage. We never sell your data, and we never use it for advertising."
+          ]
+        },
+        {
+          "h": "Your rights",
+          "body": [
+            "You may ask to see the data we hold about you, to correct it, or to have it erased. You may also nominate someone to exercise these rights on your behalf. Contact our Officer below to make a request."
+          ]
+        },
+        {
+          "h": "Retention",
+          "body": [
+            "We keep your data only for as long as your claim needs it, or as the law requires, and then delete it."
+          ]
+        },
+        {
+          "h": "Cookies",
+          "body": [
+            "We use only essential cookies by default. Analytics cookies are used only if you accept them, and never carry your personal data in a web address."
+          ]
+        }
+      ]
+    },
+    "grievance": {
+      "title": "Grievance & Data Protection Officer",
+      "updated": "Last updated: December 2026",
+      "lead": "If you have a complaint, or a request about your personal data, this is who to contact.",
+      "sections": [
+        {
+          "h": "Who to contact",
+          "body": [
+            "Name: [to be appointed]",
+            "Email: grievance@aasra.in",
+            "Address: [registered office address], Mumbai, Maharashtra"
+          ]
+        },
+        {
+          "h": "What they handle",
+          "body": [
+            "Complaints about our service, and requests to see, correct or erase your personal data under the Digital Personal Data Protection Act, 2023."
+          ]
+        },
+        {
+          "h": "Response time",
+          "body": [
+            "We acknowledge every grievance within 48 hours and aim to resolve it within the timelines set by law."
+          ]
+        }
+      ]
+    }
+  },
+  "security": {
+    "title": "सुरक्षा और निजता",
+    "lead": "A death-claim service handles a family's most sensitive documents. Here is exactly how we keep them safe, and what we will never do.",
+    "sections": [
+      {
+        "h": "Your documents are encrypted on your device",
+        "body": [
+          "The document vault encrypts every file on your own device, before it reaches us, using strong encryption (AES-GCM, with a key derived from your passphrase). We store only the encrypted version, so no one at Aasra can read your documents without your passphrase."
+        ]
+      },
+      {
+        "h": "Access is restricted and logged",
+        "body": [
+          "Only the people working on your case can see its data, and every access is recorded. We keep an audit trail so nothing happens to your file unseen."
+        ]
+      },
+      {
+        "h": "Built for the DPDP Act, 2023",
+        "body": [
+          "We collect only what a claim needs, with your consent, for a stated purpose, and we delete it when it is no longer needed. You can ask to see, correct or erase your data at any time."
+        ]
+      },
+      {
+        "h": "How we verify heirs",
+        "body": [
+          "Before any claim is made, we confirm identity and relationship using official records and identity verification. This protects the rightful family and gives institutions a verified trail they can trust."
+        ]
+      },
+      {
+        "h": "Advocates are independent",
+        "body": [
+          "Any legal work is handled by independent advocates you engage and pay directly. Aasra does not practise law and does not share their fees."
+        ]
+      },
+      {
+        "h": "What we never do",
+        "body": [
+          "We never ask for your banking password or PIN. We never take a cut of what you recover. We never sell your data or use it for advertising."
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "title": "सरल, निश्चित मूल्य",
+    "lead": "You always pay a fixed fee for the help you choose, never a percentage of what you recover.",
+    "tiersTitle": "Three ways to get help",
+    "tiers": [
+      {
+        "name": "Claim Kit",
+        "price": "Rs 1,000",
+        "tag": "Do it yourself",
+        "body": "Our tools to handle the claim yourself: the lost-money map, forms that fill from one document, and step-by-step checklists. Best if you are comfortable doing the paperwork.",
+        "cta": "Get your free estimate"
+      },
+      {
+        "name": "Assisted",
+        "price": "Rs 6,999",
+        "tag": "We do the work with you",
+        "body": "A named case manager works the claim with you, prepares the paperwork, and keeps every institution moving. Best for most families.",
+        "cta": "Get your free estimate"
+      },
+      {
+        "name": "Full / NRI",
+        "price": "Rs 15,000 onwards",
+        "tag": "Handled for you",
+        "body": "We handle the whole claim end to end, including complex estates and families living abroad, with an advocate engaged where legal work is needed. Priced to the case.",
+        "cta": "Talk to us"
+      }
+    ],
+    "fixedFeeTitle": "Always a fixed fee",
+    "fixedFeeBody": "We never charge a percentage of what you recover, and we never share fees with advocates. The Claim Kit is a set of do-it-yourself tools, not a trial that pushes you to pay more.",
+    "passthroughTitle": "Costs that are not ours",
+    "passthroughBody": "Government, court and statutory fees, and applicable GST, are pass-through costs. They are paid by you, shown separately, and never marked up by us. Any advocate you engage is paid by you directly.",
+    "b2bTitle": "For institutions",
+    "b2bBody": "Employers, banks and insurers are priced per claim or per pilot. Contact us to discuss a pilot.",
+    "b2bCta": "Book a pilot"
+  },
+  "institutions": {
+    "title": "संस्थानों के लिए",
+    "lead": "A faster, verified way to settle death-benefit and transmission claims, for the employers, banks and insurers who hold them.",
+    "sections": [
+      {
+        "h": "The claims workflow",
+        "body": [
+          "When an employee or customer dies, their family faces a maze of forms across many departments. Aasra runs that process end to end: intake, document checks, heir verification and coordination, so the claim is settled faster and with less load on your team."
+        ]
+      },
+      {
+        "h": "Verified heirs you can trust",
+        "body": [
+          "Every claimant is identity-verified and relationship-checked against official records, with an audit trail. This lowers your payout risk and gives your compliance team a defensible record."
+        ]
+      },
+      {
+        "h": "Compliance posture",
+        "body": [
+          "We operate within the frameworks you answer to: RBI guidance on transmission and unclaimed deposits, IRDAI norms on death claims, and the Digital Personal Data Protection Act, 2023."
+        ]
+      },
+      {
+        "h": "Service levels and security",
+        "body": [
+          "Defined turnaround times, encrypted handling of personal data, restricted and logged access, and a single point of contact for your team."
+        ]
+      }
+    ],
+    "ctaTitle": "Start a pilot",
+    "ctaBody": "Book a pilot or open a letter-of-intent discussion. We will scope a small, measurable first run with your team.",
+    "cta": "Book a pilot",
+    "caseStudyTitle": "Case study",
+    "caseStudyBody": "Coming soon."
   }
 }

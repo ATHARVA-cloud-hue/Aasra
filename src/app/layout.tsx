@@ -14,6 +14,7 @@ import { getUserLocale } from "@/i18n/locale";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { DemoModeBanner } from "@/components/layout/DemoModeBanner";
+import { ConsentBanner } from "@/components/layout/ConsentBanner";
 import { ChatAssistant } from "@/components/chat/ChatAssistant";
 
 /*
@@ -184,6 +185,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
             wants to open it calls openChat() from src/lib/chatBus.ts.
           */}
           <ChatAssistant />
+          <ConsentBanner />
         </NextIntlClientProvider>
       </body>
     </html>

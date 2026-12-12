@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
+import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { HeaderAuth } from "@/components/layout/HeaderAuth";
 import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
@@ -42,13 +43,16 @@ export async function SiteHeader() {
             <HeaderLink href="/recovery" label={t("nav.recoveryFull")}>
               {t("nav.recovery")}
             </HeaderLink>
-            <HeaderLink href="/hidden-assets" label={t("nav.findLostMoneyFull")}>
-              {t("nav.findLostMoney")}
-            </HeaderLink>
+            <HeaderLink href="/pricing">{t("nav.pricing")}</HeaderLink>
+            <HeaderLink href="/institutions">{t("nav.forInstitutions")}</HeaderLink>
           </span>
           <HeaderLink href="/lawyers">{t("nav.talkToLawyer")}</HeaderLink>
           <LanguageSwitcher />
           <HeaderAuth />
+          {/* The one primary action, on every page. */}
+          <Button href="/recovery" className="ml-1">
+            {t("nav.freeEstimate")}
+          </Button>
         </nav>
       </Container>
     </header>
