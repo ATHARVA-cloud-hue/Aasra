@@ -51,17 +51,61 @@ export default async function Home() {
           </FadeIn>
 
           <FadeIn delay={450} className="mt-10 flex flex-col items-center gap-4">
-            <Button href="/login" size="lg" className="w-full sm:w-auto">
-              {t("startClaim")}
+            <Button href="/recovery" size="lg" className="w-full sm:w-auto">
+              {t("freeEstimateCta")}
             </Button>
-            <Button href="/plan-ahead" variant="secondary" className="w-full sm:w-auto">
-              {t("planAhead")}
+            <Button href="/login" variant="secondary" className="w-full sm:w-auto">
+              {t("startClaim")}
             </Button>
           </FadeIn>
 
           <FadeIn delay={600}>
             <p className="mt-6 text-sm text-ink-muted">{t("reassurance")}</p>
           </FadeIn>
+
+          {/* ---------- Trust proof, above the fold ---------- */}
+          <FadeIn delay={700}>
+            <ul
+              className="mx-auto mt-8 flex max-w-2xl flex-wrap justify-center gap-x-3 gap-y-2"
+              aria-label={t("trust.title")}
+            >
+              {["verified", "secure", "independent", "noCut"].map((item) => (
+                <li
+                  key={item}
+                  className="rounded-full border border-sage-200 bg-sage-50 px-3.5 py-1.5 text-sm text-sage-800"
+                >
+                  {t(`trust.${item}`)}
+                </li>
+              ))}
+            </ul>
+          </FadeIn>
+        </Container>
+      </section>
+
+      {/* ---------- Two doors: families and institutions ---------- */}
+      <section className="pb-8">
+        <Container>
+          <h2 className="sr-only">{t("doors.title")}</h2>
+          <div className="grid gap-5 sm:grid-cols-2">
+            <FadeIn>
+              <Card className="flex h-full flex-col">
+                <h3 className="text-xl">{t("doors.familiesTitle")}</h3>
+                <p className="mt-2 flex-1 text-ink-soft">{t("doors.familiesBody")}</p>
+                <Button href="/recovery" className="mt-6 w-full sm:w-auto">
+                  {t("doors.familiesCta")}
+                </Button>
+              </Card>
+            </FadeIn>
+            <FadeIn delay={120}>
+              <Card className="flex h-full flex-col">
+                <h3 className="text-xl">{t("doors.institutionsTitle")}</h3>
+                <p className="mt-2 flex-1 text-ink-soft">{t("doors.institutionsBody")}</p>
+                <Button href="/institutions" variant="secondary" className="mt-6 w-full sm:w-auto">
+                  {t("doors.institutionsCta")}
+                </Button>
+              </Card>
+            </FadeIn>
+          </div>
         </Container>
       </section>
 
